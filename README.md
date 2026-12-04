@@ -71,5 +71,4 @@ The Power BI report is still available at `dashboard/sales_dashboard.pbix`.
 ## Tools
 Python · Pandas · MySQL · SQL (Window Functions, CTEs) · Power BI · Excel
 
-## Author
-Tejas Kadam – [LinkedIn](https://linkedin.com/in/tejas-kadam-b0983b2a6)
+
