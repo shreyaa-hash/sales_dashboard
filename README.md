@@ -1,5 +1,7 @@
 # Sales Data Analytics Pipeline & Dashboard
 
+<p align="center"><strong>🧪 Local Project — no public demo currently configured</strong> &nbsp;•&nbsp; <a href="https://github.com/shreyaa-hash/sales_dashboard"><strong>💻 Source Code</strong></a></p>
+
 An end-to-end sales analytics project that takes raw order data through cleaning, database storage, SQL analysis, and interactive dashboard reporting. It explores sales, profit, product, customer, and regional performance.
 
 ![Sales Dashboard](Sales_dashboard.png)
